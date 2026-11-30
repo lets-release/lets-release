@@ -34,7 +34,12 @@ coverage
 !.vscode/launch.json
 !.vscode/extensions.json
 
+# Secret
 .npmrc
 
+# AI
+docs/superpowers
+.superpowers
 .omo
 .learnings
+.codegraph
