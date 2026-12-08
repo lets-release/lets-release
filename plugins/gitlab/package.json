@@ -39,7 +39,7 @@
     "url-join": "^6.0.0"
   },
   "devDependencies": {
-    "undici": "^8.13.1"
+    "undici": "^8.14.1"
   },
   "files": [
     "package.json",
