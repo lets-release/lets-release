@@ -35,13 +35,13 @@
     "debug": "^4.4.3",
     "execa": "^10.2.1",
     "find-up-simple": "^1.0.1",
-    "form-data": "^4.0.6",
+    "form-data": "^4.0.7",
     "lodash-es": "^4.18.1",
     "normalize-url": "^10.0.0",
     "smol-toml": "^1.9.1",
-    "strip-ansi": "^7.2.0",
+    "strip-ansi": "^8.0.0",
     "tinyglobby": "^0.2.17",
-    "undici": "^8.13.1",
+    "undici": "^8.14.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

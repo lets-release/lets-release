@@ -16,7 +16,7 @@ const commits = [
 describe("getLogs", () => {
   beforeEach(() => {
     vi.mocked(parse).mockClear();
-    // eslint-disable-next-line @typescript-eslint/no-deprecated
+
     vi.mocked(streamToArray).mockResolvedValue(commits);
   });
 

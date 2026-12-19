@@ -17,10 +17,10 @@ export function parseBranchName(
   const regExp = new RegExp(
     `^((${packages.map((name) => escapeRegExp(name)).join("|")})${escapeRegExp(separator)})(.+)$`,
   );
-  const [name, range] = regExp.exec(ref)?.slice(2) ?? [];
+  const [name, range = ref] = regExp.exec(ref)?.slice(2) ?? [];
 
   return {
     package: name,
-    range: range ?? ref,
+    range: range,
   };
 }

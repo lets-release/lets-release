@@ -68,14 +68,17 @@ export async function mapMatchBranch<T extends BranchType = BranchType>(
         return [];
       }
 
-      const { artifacts } = await getNote(tag, { cwd: repositoryRoot, env });
+      const { artifacts = [] } = await getNote(tag, {
+        cwd: repositoryRoot,
+        env,
+      });
 
       return [
         {
           package: pkg.uniqueName,
           tag,
           version: cleanVersion,
-          artifacts: artifacts ?? [],
+          artifacts: artifacts,
         },
       ];
     }),

@@ -45,7 +45,7 @@ export async function addComment(
         nextRelease,
         releases
           .find(({ tag }) => tag === nextRelease.tag)
-          ?.artifacts.filter(({ name }) => !!name),
+          ?.artifacts.filter(({ name }) => name),
       );
 
   try {

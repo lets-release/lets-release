@@ -21,7 +21,7 @@ export function formatCalVer(
 ) {
   const { tokens } = parseCalVerFormat(format);
   const main = (Object.entries(tokens) as [string, string][])
-    .filter(([, token]) => !!token)
+    .filter(([, token]) => token)
     .reduce((version, [key, token]) => {
       const value = tokenValues[key as keyof CalVerTokenValues];
 

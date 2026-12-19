@@ -40,7 +40,7 @@
     "read-pkg": "^10.1.0"
   },
   "devDependencies": {
-    "conventional-changelog-angular": "^9.4.0",
+    "conventional-changelog-angular": "^9.4.1",
     "conventional-changelog-conventionalcommits": "^10.4.1",
     "tempy": "^3.2.0"
   },

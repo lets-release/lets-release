@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-deprecated */
 import dirGlob from "dir-glob";
 import { glob } from "tinyglobby";
 

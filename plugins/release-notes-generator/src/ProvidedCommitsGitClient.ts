@@ -23,12 +23,12 @@ export class ProvidedCommitsGitClient extends ConventionalGitClient {
   // eslint-disable-next-line @typescript-eslint/require-await
   override async *getCommits(
     _params?: GetCommitsParams,
-    parserOptions?: ParserStreamOptions,
+    parserOptions: ParserStreamOptions = {},
   ): AsyncGenerator<ConventionalCommit> {
     yield* parseCommits(
       this.pkg,
       this.commits,
-      parserOptions ?? {},
+      parserOptions,
     ) as unknown as ConventionalCommit[];
   }
 

@@ -142,7 +142,7 @@ export async function preparePackage(
               return [];
             }
           })
-          .find(({ output }) => !!output)!.output;
+          .find(({ output }) => output)!.output;
         break;
       }
 

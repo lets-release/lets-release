@@ -303,7 +303,7 @@ export class LetsRelease {
             { stderr, logger },
             stepPipelinesList,
             packages,
-            (current, prev) => [...(prev ?? []), ...current],
+            (current, prev = []) => [...prev, ...current],
             async (index, stepPipelines, packages) =>
               await this.handleMergedReleases(
                 repoAuthUrl,
@@ -383,7 +383,7 @@ export class LetsRelease {
       { stderr, logger },
       stepPipelinesList,
       packages,
-      (current, prev) => [...(prev ?? []), ...current],
+      (current, prev = []) => [...prev, ...current],
       async (index, stepPipelines, packages) =>
         await this.publishReleases(
           repoAuthUrl,
