@@ -30,9 +30,9 @@
     "build": "rimraf ./dist && tspc --build tsconfig.build.json"
   },
   "dependencies": {
-    "@gitbeaker/core": "^44.1.10",
-    "@gitbeaker/requester-utils": "^44.1.10",
-    "@gitbeaker/rest": "^44.1.10",
+    "@gitbeaker/core": "^44.2.1",
+    "@gitbeaker/requester-utils": "^44.2.1",
+    "@gitbeaker/rest": "^44.2.1",
     "@lets-release/config": "workspace:^",
     "@lets-release/git-host": "workspace:^",
     "read-pkg": "^10.1.0",

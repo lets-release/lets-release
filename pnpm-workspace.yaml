@@ -4,7 +4,6 @@ packages:
 includeWorkspaceRoot: true
 allowBuilds:
   cpu-features: true
-  esbuild: true
   oxc-resolver: true
   protobufjs: true
   ssh2: true
