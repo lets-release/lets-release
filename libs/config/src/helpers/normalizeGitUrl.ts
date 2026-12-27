@@ -1,15 +1,13 @@
-import hostedGitInfo from "hosted-git-info";
+import GitHost from "hosted-git-info";
 
 import { getUrlProtocol } from "src/helpers/getUrlProtocol";
 
-const { fromUrl } = hostedGitInfo;
-
 export function normalizeGitUrl(url: string) {
-  const info = fromUrl(url, { noGitPlus: true });
+  const info = GitHost.fromUrl(url, { noGitPlus: true });
 
   if (info?.getDefaultRepresentation() === "shortcut") {
     // Expand shorthand URLs (such as `owner/repo` or `gitlab:owner/repo`)
-    return info.https();
+    return info.https() ?? url;
   }
 
   const protocol = getUrlProtocol(url);
