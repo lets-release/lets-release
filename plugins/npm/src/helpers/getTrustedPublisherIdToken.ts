@@ -4,7 +4,7 @@ import debug from "debug";
 import { AnalyzeCommitsContext } from "@lets-release/config";
 
 import { TrustedPublisher } from "src/enums/TrustedPublisher";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { NpmPackageContext } from "src/types/NpmPackageContext";
 
 // inspired by https://github.com/semantic-release/npm/issues/958

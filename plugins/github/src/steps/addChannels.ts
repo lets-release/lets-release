@@ -5,7 +5,7 @@ import { BranchType, Step, StepFunction } from "@lets-release/config";
 
 import { GITHUB_ARTIFACT_NAME } from "src/constants/GITHUB_ARTIFACT_NAME";
 import { ensureGitHubContext } from "src/helpers/ensureGitHubContext";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitHubOptions } from "src/schemas/GitHubOptions";
 
 export const addChannels: StepFunction<

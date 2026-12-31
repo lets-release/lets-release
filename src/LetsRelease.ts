@@ -36,7 +36,7 @@ import {
   defaultGitUsername,
   name,
   version,
-} from "src/program";
+} from "src/metadata";
 import { MatchBranch } from "src/types/MatchBranch";
 import {
   NormalizedStepContext,

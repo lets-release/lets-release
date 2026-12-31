@@ -6,7 +6,7 @@ import { SuccessContext } from "@lets-release/config";
 import { getSuccessComment } from "@lets-release/git-host";
 
 import { LetsReleaseOctokit } from "src/LetsReleaseOctokit";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { ResolvedGitHubOptions } from "src/schemas/GitHubOptions";
 import { Issue } from "src/types/Issue";
 

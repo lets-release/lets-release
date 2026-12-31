@@ -6,7 +6,7 @@ import debug from "debug";
 import { CliOptions } from "@lets-release/config";
 
 import { LetsRelease } from "src/LetsRelease";
-import { name, version } from "src/program";
+import { name, version } from "src/metadata";
 
 async function command() {
   const { options } = cac("lets-release")

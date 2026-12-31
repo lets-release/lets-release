@@ -11,7 +11,7 @@ import {
   loadModule,
 } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { NormalizedStepContext } from "src/types/NormalizedStepContext";
 import { NormalizedStepFunction } from "src/types/NormalizedStepFunction";
 import { NormalizedStepResult } from "src/types/NormalizedStepResult";

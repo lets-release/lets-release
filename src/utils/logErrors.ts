@@ -5,7 +5,7 @@ import {
   extractErrors,
 } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { parseMarkdown } from "src/utils/parseMarkdown";
 
 export async function logErrors(

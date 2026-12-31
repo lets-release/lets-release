@@ -10,7 +10,7 @@ import {
 } from "@lets-release/config";
 import { ParsedCommit } from "@lets-release/conventional-changelog";
 
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { ReleaseRule } from "src/schemas/ReleaseRule";
 
 const HIGHEST_RELEASE_TYPE = RELEASE_TYPES[0];

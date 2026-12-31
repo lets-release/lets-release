@@ -5,7 +5,7 @@ import { fetch } from "undici";
 import { AnalyzeCommitsContext } from "@lets-release/config";
 
 import { TrustedPublisher } from "src/enums/TrustedPublisher";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { PyPIPackageContext } from "src/types/PyPIPackageContext";
 
 // https://docs.pypi.org/trusted-publishers/using-a-publisher

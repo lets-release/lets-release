@@ -6,7 +6,7 @@ import { uniq } from "lodash-es";
 
 import { Commit, Package, VerifyConditionsContext } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { getMatchFiles } from "src/utils/getMatchFiles";
 import { getCommittedFiles } from "src/utils/git/getCommittedFiles";
 import { getLogs } from "src/utils/git/getLogs";

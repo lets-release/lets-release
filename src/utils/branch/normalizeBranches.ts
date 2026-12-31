@@ -4,7 +4,7 @@ import { isNil, pickBy } from "lodash-es";
 import { BranchType, Branches, Package } from "@lets-release/config";
 
 import { NoMainBranchError } from "src/errors/NoMainBranchError";
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { MatchBranchWithTags } from "src/types/MatchBranchWithTags";
 import { normalizeMainBranch } from "src/utils/branch/normalizeMainBranch";
 import { normalizeMaintenanceBranches } from "src/utils/branch/normalizeMaintenanceBranches";

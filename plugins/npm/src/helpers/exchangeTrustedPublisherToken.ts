@@ -3,7 +3,7 @@ import { fetch } from "undici";
 
 import { AnalyzeCommitsContext } from "@lets-release/config";
 
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { NpmPackageContext } from "src/types/NpmPackageContext";
 
 // inspired by https://github.com/semantic-release/npm/issues/958

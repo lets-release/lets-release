@@ -7,7 +7,7 @@ import { glob } from "tinyglobby";
 
 import { PublishContext } from "@lets-release/config";
 
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { Asset } from "src/schemas/Asset";
 import { AssetObject } from "src/schemas/AssetObject";
 import { ReleaseAsset } from "src/types/ReleaseAsset";

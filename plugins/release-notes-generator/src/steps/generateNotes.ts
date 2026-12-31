@@ -7,7 +7,7 @@ import { readPackageUp } from "read-package-up";
 import { Step, StepFunction, parseGitUrl } from "@lets-release/config";
 import { loadPreset } from "@lets-release/conventional-changelog";
 
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { ProvidedCommitsGitClient } from "src/ProvidedCommitsGitClient";
 import { ReleaseNotesGeneratorOptions } from "src/schemas/ReleaseNotesGeneratorOptions";
 

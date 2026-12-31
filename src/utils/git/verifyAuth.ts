@@ -1,7 +1,7 @@
 import debug from "debug";
 import { $, Options } from "execa";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 /**
  * Verify the write access authorization to remote repository with push dry-run.

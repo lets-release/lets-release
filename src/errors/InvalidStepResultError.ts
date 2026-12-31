@@ -1,6 +1,6 @@
 import { LetsReleaseError, Package, Step } from "@lets-release/config";
 
-import { name, version } from "src/program";
+import { name, version } from "src/metadata";
 import { stringify } from "src/utils/stringify";
 
 export class InvalidStepResultError extends LetsReleaseError {

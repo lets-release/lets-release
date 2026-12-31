@@ -29,7 +29,7 @@ import {
 import { VersioningPrereleaseOptions } from "@lets-release/versioning";
 
 import { InvalidNextVersionError } from "src/errors/InvalidNextVersionError";
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { NormalizedStepContext } from "src/types/NormalizedStepContext";
 import { getBuildMetadata } from "src/utils/branch/getBuildMetadata";
 import { getLatestVersion } from "src/utils/branch/getLatestVersion";

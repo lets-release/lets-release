@@ -2,7 +2,7 @@ import { DEFAULT_PYPI_REGISTRY } from "src/constants/DEFAULT_PYPI_REGISTRY";
 import { getPoetryRegistries } from "src/helpers/getPoetryRegistries";
 import { getRegistry } from "src/helpers/getRegistry";
 import { getUvConfig } from "src/helpers/getUvConfig";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { PyPIPackageContext } from "src/types/PyPIPackageContext";
 
 vi.mock("src/helpers/getPoetryRegistries");

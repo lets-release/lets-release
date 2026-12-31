@@ -1,7 +1,7 @@
 import debug from "debug";
 import { $, Options } from "execa";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 /**
  * Test if the current working directory is a Git repository.

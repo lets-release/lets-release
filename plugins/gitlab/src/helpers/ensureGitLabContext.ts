@@ -12,7 +12,7 @@ import { NoGitLabTokenError } from "src/errors/NoGitLabTokenError";
 import { RepoNotFoundError } from "src/errors/RepoNotFoundError";
 import { parseGitLabUrl } from "src/helpers/parseGitLabUrl";
 import { resolveGitLabOptions } from "src/helpers/resolveGitLabOptions";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitLabOptions } from "src/schemas/GitLabOptions";
 import { GitLabContext } from "src/types/GitLabContext";
 

@@ -4,7 +4,7 @@ import { isNil } from "lodash-es";
 import { ReleaseResult, Step, StepFunction } from "@lets-release/config";
 
 import { exec } from "src/helpers/exec";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { ExecOptions } from "src/schemas/ExecOptions";
 
 export const publish: StepFunction<Step.publish, ExecOptions> = async (

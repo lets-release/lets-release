@@ -10,7 +10,7 @@ import { DEFAULT_PYPI_REGISTRY } from "src/constants/DEFAULT_PYPI_REGISTRY";
 import { PyPIPackageManagerName } from "src/enums/PyPIPackageManagerName";
 import { getPoetryRegistries } from "src/helpers/getPoetryRegistries";
 import { getUvConfig } from "src/helpers/getUvConfig";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { PyPIPackageContext } from "src/types/PyPIPackageContext";
 import { PyPIRegistry } from "src/types/PyPIRegistry";
 

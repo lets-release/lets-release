@@ -1,7 +1,7 @@
 import { BaseContext, PluginStepSpec, Step } from "@lets-release/config";
 
 import { NoPluginStepSpecsError } from "src/errors/NoPluginStepSpecsError";
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { NormalizedStepContext } from "src/types/NormalizedStepContext";
 import { NormalizedStepFunction } from "src/types/NormalizedStepFunction";
 import { StepDefinitions } from "src/types/StepDefinitions";

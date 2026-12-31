@@ -2,7 +2,7 @@ import debug from "debug";
 import { $, Options } from "execa";
 import stripAnsi from "strip-ansi";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 /**
  * Get the repository remote URL.

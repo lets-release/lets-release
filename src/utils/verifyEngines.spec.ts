@@ -1,8 +1,8 @@
 import { UnsupportedNodeVersionError } from "src/errors/UnsupportedNodeVersionError";
-import * as program from "src/program";
+import * as program from "src/metadata";
 import { verifyEngines } from "src/utils/verifyEngines";
 
-vi.mock("src/program", () => {
+vi.mock("src/metadata", () => {
   const major = Number(process.version.replace(/^v/, "").split(".", 1)[0]);
 
   return {

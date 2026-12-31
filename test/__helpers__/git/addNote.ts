@@ -2,7 +2,7 @@ import { $ } from "execa";
 
 import { Artifact } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 export async function addNote(cwd: string, ref: string, artifacts: Artifact[]) {
   await $({

@@ -21,7 +21,7 @@ import { InvalidMaintenanceMergeError } from "src/errors/InvalidMaintenanceMerge
 import { InvalidNextVersionError } from "src/errors/InvalidNextVersionError";
 import { InvalidStepResultError } from "src/errors/InvalidStepResultError";
 import { LetsRelease } from "src/LetsRelease";
-import { defaultGitUserEmail, defaultGitUsername, name } from "src/program";
+import { defaultGitUserEmail, defaultGitUsername, name } from "src/metadata";
 import { getCommits } from "src/utils/branch/getCommits";
 import { getNote } from "src/utils/git/getNote";
 import { getTagHash } from "src/utils/git/getTagHash";

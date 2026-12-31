@@ -8,7 +8,7 @@ import { PackageInfo, Step, StepFunction } from "@lets-release/config";
 
 import { PYPI_PACKAGE_TYPE } from "src/constants/PYPI_PACKAGE_TYPE";
 import { getPyPIPackageContext } from "src/helpers/getPyPIPackageContext";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { PyPIOptions } from "src/schemas/PyPIOptions";
 import { PyPIPackageContext } from "src/types/PyPIPackageContext";
 

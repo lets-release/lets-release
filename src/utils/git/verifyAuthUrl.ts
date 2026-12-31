@@ -1,7 +1,7 @@
 import debug from "debug";
 import { Options } from "execa";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { verifyAuth } from "src/utils/git/verifyAuth";
 
 /**

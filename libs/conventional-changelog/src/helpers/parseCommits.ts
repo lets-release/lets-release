@@ -4,7 +4,7 @@ import debug from "debug";
 
 import { Commit, Package } from "@lets-release/config";
 
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { ParsedCommit } from "src/types/ParsedCommit";
 
 export function parseCommits(

@@ -12,7 +12,7 @@ import { RepoNotFoundError } from "src/errors/RepoNotFoundError";
 import { parseGitHubUrl } from "src/helpers/parseGitHubUrl";
 import { resolveGitHubOptions } from "src/helpers/resolveGitHubOptions";
 import { LetsReleaseOctokit } from "src/LetsReleaseOctokit";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitHubOptions } from "src/schemas/GitHubOptions";
 import { GitHubContext } from "src/types/GitHubContext";
 

@@ -6,7 +6,7 @@ import { Step, StepFunction } from "@lets-release/config";
 
 import { GITLAB_ARTIFACT_NAME } from "src/constants/GITLAB_ARTIFACT_NAME";
 import { ensureGitLabContext } from "src/helpers/ensureGitLabContext";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitLabOptions } from "src/schemas/GitLabOptions";
 
 export const addChannels: StepFunction<

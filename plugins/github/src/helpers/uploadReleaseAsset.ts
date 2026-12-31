@@ -9,7 +9,7 @@ import { PublishContext } from "@lets-release/config";
 import { ReleaseAsset, ReleaseAssetObject } from "@lets-release/git-host";
 
 import { LetsReleaseOctokit } from "src/LetsReleaseOctokit";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 
 export async function uploadReleaseAsset(
   context: PublishContext,

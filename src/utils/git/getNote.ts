@@ -3,7 +3,7 @@ import { $, ExecaError, Options } from "execa";
 import { merge } from "lodash-es";
 import stripAnsi from "strip-ansi";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { TagNote } from "src/types/TagNote";
 
 const handleError = (error: ExecaError) => {

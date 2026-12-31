@@ -11,7 +11,7 @@ import {
 } from "@lets-release/config";
 import { isValidSemVer } from "@lets-release/semver";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { MatchBranch, MatchPrereleaseBranch } from "src/types/MatchBranch";
 import { MatchBranchWithTags } from "src/types/MatchBranchWithTags";
 import { sortPackageVersions } from "src/utils/branch/sortPackageVersions";

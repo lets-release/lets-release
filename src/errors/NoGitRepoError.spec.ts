@@ -1,5 +1,5 @@
 import { NoGitRepoError } from "src/errors/NoGitRepoError";
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 describe("NoGitRepoError", () => {
   it("should be defined", () => {

@@ -11,7 +11,7 @@ import { ReleaseAsset } from "@lets-release/git-host";
 
 import { AssetTarget } from "src/enums/AssetTarget";
 import { AssetType } from "src/enums/AssetType";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import {
   GitLabAssetObject,
   ResolvedGitLabAssetObjectWithPath,

@@ -5,7 +5,7 @@ import micromatch from "micromatch";
 
 import { BaseContext, GlobPattern } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 export function getMatchFiles(
   { repositoryRoot }: Pick<BaseContext, "repositoryRoot">,

@@ -5,7 +5,7 @@ import { throttling } from "@octokit/plugin-throttling";
 
 import { OCTOKIT_MAX_RETRIES } from "src/constants/OCTOKIT_MAX_RETRIES";
 import { handleRateLimit } from "src/helpers/handleRateLimit";
-import { version } from "src/plugin";
+import { version } from "src/metadata";
 
 export const LetsReleaseOctokit = Octokit.plugin(
   paginateRest,

@@ -15,7 +15,7 @@ import { addComment } from "src/helpers/addComment";
 import { ensureGitLabContext } from "src/helpers/ensureGitLabContext";
 import { findIssues } from "src/helpers/findIssues";
 import { getAssociatedMergeRequests } from "src/helpers/getAssociatedMergeRequests";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitLabOptions } from "src/schemas/GitLabOptions";
 
 export const success: StepFunction<Step.success, GitLabOptions> = async (

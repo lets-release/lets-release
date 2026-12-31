@@ -24,7 +24,7 @@ import {
   parseSemVerXRange,
 } from "@lets-release/semver";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { MatchMaintenanceBranch } from "src/types/MatchBranch";
 import { MatchBranchWithTags } from "src/types/MatchBranchWithTags";
 import { getFirstVersion } from "src/utils/branch/getFirstVersion";

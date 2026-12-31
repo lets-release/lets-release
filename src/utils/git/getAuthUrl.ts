@@ -4,7 +4,7 @@ import { isNil } from "lodash-es";
 
 import { normalizeGitUrl } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { formatAuthUrl } from "src/utils/git/formatAuthUrl";
 import { verifyAuth } from "src/utils/git/verifyAuth";
 import { verifyAuthUrl } from "src/utils/git/verifyAuthUrl";

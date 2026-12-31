@@ -1,6 +1,6 @@
 import { LetsReleaseError } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 
 export class NoGitRepoError extends LetsReleaseError {
   constructor(private cwd: string) {

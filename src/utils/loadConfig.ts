@@ -4,7 +4,7 @@ import { isNil, pickBy } from "lodash-es";
 
 import { BaseContext, NormalizedOptions, Options } from "@lets-release/config";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { getRepoUrl } from "src/utils/getRepoUrl";
 import { getRemoteUrl } from "src/utils/git/getRemoteUrl";
 

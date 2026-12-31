@@ -8,7 +8,7 @@ import { PackageInfo, Step, StepFunction } from "@lets-release/config";
 
 import { NPM_PACKAGE_TYPE } from "src/constants/NPM_PACKAGE_TYPE";
 import { getNpmPackageContext } from "src/helpers/getNpmPackageContext";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { NpmOptions } from "src/schemas/NpmOptions";
 import { NpmPackageContext } from "src/types/NpmPackageContext";
 

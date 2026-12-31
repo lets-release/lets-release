@@ -1,7 +1,7 @@
 import { satisfies } from "semver";
 
 import { UnsupportedNodeVersionError } from "src/errors/UnsupportedNodeVersionError";
-import { engines } from "src/program";
+import { engines } from "src/metadata";
 
 export function verifyEngines() {
   if (

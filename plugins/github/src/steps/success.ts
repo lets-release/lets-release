@@ -18,7 +18,7 @@ import { filterPullRequest } from "src/helpers/filterPullRequest";
 import { generateGetBatchIssuesOrPullRequestsQuery } from "src/helpers/generateGetBatchIssuesOrPullRequestsQuery";
 import { getAssociatedPullRequests } from "src/helpers/getAssociatedPullRequests";
 import { getRepoInfo } from "src/helpers/getRepoInfo";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { GitHubOptions } from "src/schemas/GitHubOptions";
 import { GitHubArtifact } from "src/types/GitHubArtifact";
 import { Issue } from "src/types/Issue";

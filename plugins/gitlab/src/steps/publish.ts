@@ -9,7 +9,7 @@ import { findUniqueReleaseAssets } from "@lets-release/git-host";
 import { GITLAB_ARTIFACT_NAME } from "src/constants/GITLAB_ARTIFACT_NAME";
 import { ensureGitLabContext } from "src/helpers/ensureGitLabContext";
 import { uploadReleaseAsset } from "src/helpers/uploadReleaseAsset";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import {
   GitLabAssetObject,
   ResolvedGitLabAssetObjectWithPath,

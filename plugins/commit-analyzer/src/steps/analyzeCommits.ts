@@ -12,7 +12,7 @@ import { loadPreset, parseCommits } from "@lets-release/conventional-changelog";
 import { DEFAULT_RELEASE_RULES } from "src/constants/DEFAULT_RELEASE_RULES";
 import { analyzeCommit } from "src/helpers/analyzeCommit";
 import { loadReleaseRules } from "src/helpers/loadReleaseRules";
-import { name } from "src/plugin";
+import { name } from "src/metadata";
 import { CommitAnalyzerOptions } from "src/schemas/CommitAnalyzerOptions";
 
 const HIGHEST_RELEASE_TYPE = RELEASE_TYPES[0];

@@ -13,7 +13,7 @@ import {
   increaseSemVer,
 } from "@lets-release/semver";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { MatchBranchWithTags } from "src/types/MatchBranchWithTags";
 
 export function normalizeReleaseBranch<

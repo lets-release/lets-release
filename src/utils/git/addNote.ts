@@ -1,6 +1,6 @@
 import { $, Options } from "execa";
 
-import { name } from "src/program";
+import { name } from "src/metadata";
 import { TagNote } from "src/types/TagNote";
 
 /**
