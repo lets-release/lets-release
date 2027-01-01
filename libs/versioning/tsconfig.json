@@ -1,6 +1,6 @@
 {
   "extends": "./tsconfig.base.json",
-  "include": ["./src/**/*.ts", "./vitest.unit.config.ts"],
+  "include": ["./src/**/*.ts", "./tsdown.config.ts", "./vitest.unit.config.ts"],
   "compilerOptions": {
     "allowImportingTsExtensions": true,
     "emitDeclarationOnly": true

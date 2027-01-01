@@ -26,7 +26,7 @@
     "test": "vitest --config ./vitest.unit.config.ts",
     "test:cov": "vitest --config ./vitest.unit.config.ts --coverage.enabled",
     "type-check": "rimraf ./dist && tsc --build",
-    "build": "rimraf ./dist && tspc --build tsconfig.build.json"
+    "build": "tsdown"
   },
   "dependencies": {
     "@lets-release/config": "workspace:^",

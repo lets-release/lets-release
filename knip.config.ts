@@ -6,11 +6,6 @@ const config: KnipConfig = {
       entry: "src/{index,cli}.ts",
       project: ["src/**", "test/**", "!**/*.spec.ts"],
       ignore: ["test/__fixtures__/**", "dist/**"],
-      ignoreDependencies: [
-        "@aliser/ts-transformer-append-js-extension",
-        "prettier-eslint",
-        "typescript-transform-paths",
-      ],
     },
     "libs/*": {
       project: ["**/*.ts", "!**/*.spec.ts"],

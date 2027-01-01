@@ -29,7 +29,7 @@
     "type-check": "rimraf ./dist && tsc --build",
     "copy-pypi-server-config": "ncp ./src/services/PyPIServer/.htpasswd ./dist/services/PyPIServer/.htpasswd",
     "copy-verdaccio-config": "ncp ./src/services/Verdaccio/config.yaml ./dist/services/Verdaccio/config.yaml",
-    "build": "rimraf ./dist && tspc --build tsconfig.build.json",
+    "build": "tsdown",
     "postbuild": "pnpm run copy-pypi-server-config && pnpm run copy-verdaccio-config"
   },
   "dependencies": {
